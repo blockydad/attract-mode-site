@@ -23,17 +23,19 @@
 <body>
 <main>
 <h1>Attract Mode Privacy Policy</h1>
-<p class="updated">Last updated: December 7, 2026</p>
+<p class="updated">Last updated: December 13, 2026</p>
 
-<p>Attract Mode is a high score journal for retro and classic games. This policy explains what information the Attract Mode app (“the app”, “we”, “us”) handles, where it goes, and how you can delete it.</p>
+<p>Attract Mode is a high score journal for retro and classic games. This policy explains what information the Attract Mode app (“the app”, “we”, “us”) handles, where it goes, why, how long it is kept, and what rights you have over it.</p>
+
+<p><strong>Who is responsible for your data.</strong> Attract Mode is made by <strong>{{LLC_LEGAL_NAME}}</strong>, which is the “controller” of the personal data described here. You can reach us at <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a> or with the <a href="#contact">form at the bottom of this page</a>.</p>
 
 <div class="summary">
 <p><strong>The short version</strong></p>
 <ul>
   <li>Your game journal (systems, games, scores, photos and notes) is stored on your phone. We don’t have a server that receives it.</li>
   <li>The app has no ads, no analytics and no tracking, and we never sell your data.</li>
-  <li>Some optional features send limited data to other services: box art lookups, the Premium subscription, Google Drive backup, system requests, and Game Rooms. Each is described below.</li>
-  <li>You can delete your data at any time. See <a href="#deleting-your-data">Deleting your data</a>.</li>
+  <li>Some optional features send limited data to other services: box art lookups, Twin Galaxies record lookups, the Premium subscription, Google Drive backup, system requests, Game Rooms, and Discord posting for rooms whose owner turns it on. Each is described below.</li>
+  <li>You can delete your data at any time, and you have other rights over it too. See <a href="#deleting-your-data">Deleting your data</a> and <a href="#your-rights">Your rights</a>.</li>
 </ul>
 </div>
 
@@ -54,6 +56,9 @@
 <h3>Box art lookups</h3>
 <p>When you add a game, the app can look up its box art. To do this it sends the game’s title and system to <a href="https://www.screenscraper.fr/">ScreenScraper</a> or to GitHub (which hosts the <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> image collection). No account information or other personal information is sent. Like any website, these services can see your device’s IP address when the request is made.</p>
 
+<h3>Twin Galaxies record lookups (Premium)</h3>
+<p>Some screens can look up a game’s record rules on <a href="https://www.twingalaxies.com/">Twin Galaxies</a>. When you tap to do this, the app sends the game’s title, platform and the options you picked to Twin Galaxies’ public service. No account, name, score photo or other personal information is sent, but like any website Twin Galaxies can see your device’s IP address. Links that open the Twin Galaxies website are covered by their own privacy policy.</p>
+
 <h3>Premium subscription</h3>
 <p>Premium is bought through Google Play. Google handles the payment; we never see your card or billing details. Subscription status is managed through <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>, which receives a random app user ID and your purchase records (such as which product you bought and when it renews or expires) so the app can tell whether Premium is active. Google’s handling of purchases is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
@@ -67,13 +72,33 @@
 <p>Game Rooms let you share scores with friends in private rooms. It is optional and only turns on when you sign in to it. Game Rooms runs on Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions and Firebase Cloud Messaging), and data is stored on Google’s servers, which may be in the United States.</p>
 <p>When you use Game Rooms, we store:</p>
 <ul>
-  <li><strong>Your sign-in.</strong> You sign in with your Google account through Firebase Authentication, which keeps a user ID and the basic profile Google provides (such as your email address and name). We use this only to sign you in. It is not shown to other players.</li>
+  <li><strong>Your sign-in.</strong> You sign in with your Google account through Firebase Authentication, which keeps a user ID and the basic profile Google provides (your email address, name and profile photo link). We use this only to sign you in. It is not shown to other players.</li>
   <li><strong>Your player name.</strong> The short name (up to 10 characters) you pick. Other members of your rooms can see it.</li>
   <li><strong>Rooms.</strong> The rooms you create or join, their names, invite codes, and who the members are.</li>
   <li><strong>Scores you choose to share.</strong> Only scores you share are uploaded: the game title, system, score, date, mode, difficulty, a box art file name, and which room members can see it. Your photos and the rest of your journal are never uploaded.</li>
   <li><strong>Notification tokens.</strong> If you allow notifications, a device token so we can tell you when someone in your room beats your score or when a room changes.</li>
 </ul>
-<p>Game Rooms data is used only to run Game Rooms. It is visible only to you and the members of the rooms you are in, and only to the members you chose when you shared a score.</p>
+<p>Game Rooms data is used only to run Game Rooms. It is visible only to you and the members of the rooms you are in, and only to the members you chose when you shared a score, unless the room’s owner has turned on Discord posting (see below).</p>
+<p>Google’s servers also keep short technical logs (for example, a user ID when a notification fails to send) for troubleshooting. Google deletes these automatically after a limited time, normally 30 days.</p>
+
+<h3>Discord for Game Rooms (optional, set up by the room owner)</h3>
+<p>A room’s owner can connect the room to a <a href="https://discord.com/">Discord</a> server they run. Nothing goes to Discord unless the owner sets this up, and the app tells you before you join a room that has it on.</p>
+<ul>
+  <li><strong>“Chat on Discord” link.</strong> The owner can add an invite link to their Discord server. Tapping it opens Discord, and anything you do there is covered by <a href="https://discord.com/privacy">Discord’s privacy policy</a>, not this one. The app doesn’t send Discord anything when you tap the link.</li>
+  <li><strong>Posting to a Discord channel.</strong> The owner can paste a Discord webhook address so that the room posts to one of their channels. While this is on, our server posts scores shared with the whole room to that channel: the player name, game title, system, score and its details, and the game’s box art. If the owner chooses, it also posts when a new member joins (their player name). Scores you share only with some members are not posted. Your Google account details, email address and photos are never sent to Discord.</li>
+  <li><strong>Who can see the posts.</strong> Anyone who can read that Discord channel can see the posts, and that may include people who aren’t in the room. Discord’s privacy policy covers the posts once they are on Discord.</li>
+  <li><strong>The webhook address</strong> is stored in our database where only the room’s owner and our server can read it. We also keep the IDs of the Discord messages the app posted, so we can delete them later.</li>
+  <li><strong>Turning it off.</strong> If you don’t want your scores posted, share them only with chosen members, or leave the room. The owner can turn posting off or remove the webhook at any time. When you delete your Game Rooms account, we delete the Discord messages the app posted about you. Copies other people made, and anything typed in Discord by people, are outside our control.</li>
+</ul>
+
+<h2>Why we use your data (legal basis)</h2>
+<p>If you are in the European Economic Area, the UK or Switzerland, data protection law requires us to tell you the legal basis for each use of your personal data:</p>
+<ul>
+  <li><strong>To provide features you choose to use</strong> (Game Rooms, Premium, Google Drive backup, system requests, Twin Galaxies lookups): this is necessary to provide the service you asked for (performance of a contract).</li>
+  <li><strong>Push notifications:</strong> your consent, which you give in Android’s notification prompt and can withdraw at any time in Android settings.</li>
+  <li><strong>Discord posting for a room:</strong> the legitimate interest of the room’s owner and members in sharing scores with their community. You can object at any time by sharing only with chosen members, leaving the room, or contacting us.</li>
+  <li><strong>Box art lookups, answering messages you send us, keeping the service secure and fixing problems:</strong> our legitimate interest in running a working, safe app. These uses involve very little data, and you can object at any time.</li>
+</ul>
 
 <h2>What we don’t do</h2>
 <ul>
@@ -87,23 +112,45 @@
 <ul>
   <li><strong>Your journal:</strong> delete individual games and scores in the app, or uninstall the app (or clear its storage) to remove everything on your device.</li>
   <li><strong>Google Drive backup:</strong> turn off backup in the app, and remove the app’s hidden data in Google Drive (Drive settings &gt; Manage apps &gt; Attract Mode &gt; Delete hidden app data).</li>
-  <li><strong>Game Rooms:</strong> in the app, go to Settings &gt; Delete Game Rooms account. This removes you from all your rooms, deletes every score you shared, deletes your player name and notification tokens, and deletes your sign-in. Leaving a room deletes the scores you shared in it, and deleting a room you own deletes everything shared in it.</li>
+  <li><strong>Game Rooms:</strong> in the app, go to Settings &gt; Delete Game Rooms account. This deletes every score you shared, your player name, your notification tokens, the Discord messages the app posted about you, and your sign-in. It removes you from rooms you joined. Rooms you still own are deleted for everyone, so the app first offers to hand them over to another member. Leaving a room deletes the scores you shared in it, and deleting a room you own deletes everything shared in it.</li>
   <li><strong>Can’t use the app?</strong> Contact us using the form below and say you want your Game Rooms account deleted. We’ll delete it and confirm, normally within 30 days.</li>
   <li><strong>Subscription records:</strong> you can cancel Premium in Google Play. Purchase records kept by Google and RevenueCat follow their own retention rules, and we can ask RevenueCat to delete your records if you contact us.</li>
 </ul>
-<p>We keep Game Rooms data only while your account exists. When you delete it, it is removed from our database straight away.</p>
+<h2>How long we keep data</h2>
+<ul>
+  <li><strong>Your journal</strong> stays on your phone until you delete it. We never have a copy.</li>
+  <li><strong>Game Rooms data</strong> is kept only while your account exists. When you delete it, it is removed from our database straight away.</li>
+  <li><strong>Discord message IDs</strong> are kept as long as the room and your account exist, so the posts can be deleted.</li>
+  <li><strong>Messages and system requests you send us</strong> are kept in our email for up to 2 years so we can follow up, then deleted. Formspree keeps its copy under <a href="https://formspree.io/legal/privacy-policy">its own policy</a>.</li>
+  <li><strong>Technical logs</strong> at Google are deleted automatically, normally within 30 days.</li>
+  <li><strong>Purchase records</strong> are kept by Google and RevenueCat under their own rules, which include legal requirements to keep financial records.</li>
+</ul>
+
+<h2 id="your-rights">Your rights</h2>
+<p>Wherever you live, you can ask us to:</p>
+<ul>
+  <li><strong>Access</strong> the personal data we hold about you and get a copy of it, including in a format you can move to another service (portability).</li>
+  <li><strong>Correct</strong> it if it’s wrong. You can change your player name in the app at any time.</li>
+  <li><strong>Delete</strong> it (see <a href="#deleting-your-data">Deleting your data</a>).</li>
+  <li><strong>Restrict</strong> how we use it, or <strong>object</strong> to uses based on legitimate interests.</li>
+  <li><strong>Withdraw consent</strong> where we rely on it (such as notifications), without affecting what happened before.</li>
+</ul>
+<p>To use any of these rights, email us or use the <a href="#contact">form below</a>. We may ask you to confirm it’s your account, and we’ll reply within one month. If you are in the EEA, the UK or Switzerland, you can also complain to your local data protection authority, although we’d appreciate the chance to sort it out first.</p>
+
+<h2>Where your data is processed</h2>
+<p>We use service providers that store or process data in the United States: Google (Firebase and Google Drive), RevenueCat, Formspree and Discord. Twin Galaxies, ScreenScraper (France) and GitHub may also see your IP address when the app contacts them. When personal data from the EEA, the UK or Switzerland goes to the United States, we rely on the provider’s certification under the EU‑U.S. Data Privacy Framework (and its UK and Swiss extensions) where they have one, or on the European Commission’s Standard Contractual Clauses in their data processing terms. You can ask us for more detail.</p>
 
 <h2>Security</h2>
 <p>Data the app sends is encrypted in transit (HTTPS). Game Rooms data is protected by Firebase security rules so that only the right room members can read it.</p>
 
 <h2>Children</h2>
-<p>Attract Mode is not directed at children under 13, and Game Rooms is not meant for anyone under 13. We don’t knowingly collect personal information from children under 13. If you believe a child has created a Game Rooms account, contact us and we will delete it.</p>
+<p>Attract Mode is not directed at children under 13. Game Rooms, and the Discord features that go with it, are only for people aged 16 or older. We don’t knowingly collect personal information from children under 13, or Game Rooms data from anyone under 16. If you believe a child has created a Game Rooms account, contact us and we will delete it.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, we’ll post the new version on this page and update the date at the top. If a change is significant, we’ll also mention it in the app.</p>
 
 <h2 id="contact">Contact us</h2>
-<p>Questions or deletion requests can be sent with this form:</p>
+<p>Email <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>, or send questions, deletion requests or other privacy requests with this form. The form is run by <a href="https://formspree.io/legal/privacy-policy">Formspree</a>, which passes your email address and message to us by email so we can reply. We use them only to answer you.</p>
 <form action="https://formspree.io/f/moewqebj" method="POST">
   <input type="hidden" name="_subject" value="Attract Mode privacy question">
   <label for="email">Your email (so we can reply)</label>
