@@ -34,7 +34,7 @@
 <ul>
   <li>Your game journal (systems, games, scores, photos and notes) is stored on your phone. We don’t have a server that receives it.</li>
   <li>The app has no ads, no analytics and no tracking, and we never sell your data.</li>
-  <li>Some optional features send limited data to other services: box art lookups, Twin Galaxies record lookups, the Premium subscription, Google Drive backup, system requests, Game Rooms, and Discord posting for rooms whose owner turns it on. Each is described below.</li>
+  <li>Some optional features send limited data to other services: box art lookups, Twin Galaxies record lookups, the Premium subscription, Google Drive backup, system requests, Game Rooms, and Discord or Telegram posting for rooms whose owner turns it on. Each is described below.</li>
   <li>You can delete your data at any time, and you have other rights over it too. See <a href="#deleting-your-data">Deleting your data</a> and <a href="#your-rights">Your rights</a>.</li>
 </ul>
 </div>
@@ -78,17 +78,19 @@
   <li><strong>Scores you choose to share.</strong> Only scores you share are uploaded: the game title, system, score, date, mode, difficulty, a box art file name, and which room members can see it. Your photos and the rest of your journal are never uploaded.</li>
   <li><strong>Notification tokens.</strong> If you allow notifications, a device token so we can tell you when someone in your room beats your score or when a room changes.</li>
 </ul>
-<p>Game Rooms data is used only to run Game Rooms. It is visible only to you and the members of the rooms you are in, and only to the members you chose when you shared a score, unless the room’s owner has turned on Discord posting (see below).</p>
+<p>Game Rooms data is used only to run Game Rooms. It is visible only to you and the members of the rooms you are in, and only to the members you chose when you shared a score, unless the room’s owner has turned on Discord or Telegram posting (see <a href="#chat-integrations">below</a>).</p>
 <p>Google’s servers also keep short technical logs (for example, a user ID when a notification fails to send) for troubleshooting. Google deletes these automatically after a limited time, normally 30 days.</p>
 
-<h3>Discord for Game Rooms (optional, set up by the room owner)</h3>
-<p>A room’s owner can connect the room to a <a href="https://discord.com/">Discord</a> server they run. Nothing goes to Discord unless the owner sets this up, and the app tells you before you join a room that has it on.</p>
+<h3 id="chat-integrations">Discord and Telegram for Game Rooms (optional, set up by the room owner)</h3>
+<p>A room’s owner can connect the room to a <a href="https://discord.com/">Discord</a> server or a <a href="https://telegram.org/">Telegram</a> group or channel they run. Nothing goes to either service unless the owner sets it up, and the app tells you before you join a room that has it on.</p>
 <ul>
-  <li><strong>“Chat on Discord” link.</strong> The owner can add an invite link to their Discord server. Tapping it opens Discord, and anything you do there is covered by <a href="https://discord.com/privacy">Discord’s privacy policy</a>, not this one. The app doesn’t send Discord anything when you tap the link.</li>
-  <li><strong>Posting to a Discord channel.</strong> The owner can paste a Discord webhook address so that the room posts to one of their channels. While this is on, our server posts scores shared with the whole room to that channel: the player name, game title, system, score and its details, and the game’s box art. If the owner chooses, it also posts when a new member joins (their player name). Scores you share only with some members are not posted. Your Google account details, email address and photos are never sent to Discord.</li>
-  <li><strong>Who can see the posts.</strong> Anyone who can read that Discord channel can see the posts, and that may include people who aren’t in the room. Discord’s privacy policy covers the posts once they are on Discord.</li>
-  <li><strong>The webhook address</strong> is stored in our database where only the room’s owner and our server can read it. We also keep the IDs of the Discord messages the app posted, so we can delete them later.</li>
-  <li><strong>Turning it off.</strong> If you don’t want your scores posted, share them only with chosen members, or leave the room. The owner can turn posting off or remove the webhook at any time. When you delete your Game Rooms account, we delete the Discord messages the app posted about you. Copies other people made, and anything typed in Discord by people, are outside our control.</li>
+  <li><strong>Chat links.</strong> The owner can add a “Chat on Discord” or “Chat on Telegram” invite link. Tapping it opens that app, and anything you do there is covered by <a href="https://discord.com/privacy">Discord’s</a> or <a href="https://telegram.org/privacy">Telegram’s</a> privacy policy, not this one. The app doesn’t send either service anything when you tap the link.</li>
+  <li><strong>Posting to Discord.</strong> The owner can paste a Discord webhook address so the room posts to one of their channels.</li>
+  <li><strong>Posting to Telegram.</strong> The owner can add the Attract Mode bot to their Telegram group or channel so the room posts there. Telegram is run by Telegram FZ‑LLC in Dubai, with servers outside the EU. Because of that, the app asks you before any of your posts go to a Telegram group or channel, and you can say no and still use the room.</li>
+  <li><strong>What gets posted.</strong> While posting is on, our server posts scores shared with the whole room: the player name, game title, system, score and its details, and the game’s box art. If the owner chooses, it also posts when a new member joins (their player name). Scores you share only with some members are not posted. Your Google account details, email address and photos are never sent to Discord or Telegram.</li>
+  <li><strong>Who can see the posts.</strong> Anyone who can read that Discord channel or Telegram group or channel can see the posts, and that may include people who aren’t in the room. Discord’s or Telegram’s privacy policy covers the posts once they are there.</li>
+  <li><strong>What we store.</strong> The Discord webhook address, or the Telegram chat the bot posts to, is stored in our database where only the room’s owner and our server can read it. We also keep the IDs of the messages the app posted, so we can delete them later.</li>
+  <li><strong>Turning it off.</strong> If you don’t want your scores posted, share them only with chosen members, decline Telegram posting, or leave the room. The owner can turn posting off, remove the webhook or remove the bot at any time. When you delete your Game Rooms account, we delete the Discord and Telegram messages the app posted about you. Telegram may not let us delete older messages in some chats. If so, we’ll tell the room’s owner, who can remove them as an admin. Copies other people made, and anything people typed in Discord or Telegram, are outside our control.</li>
 </ul>
 
 <h2>Why we use your data (legal basis)</h2>
@@ -97,6 +99,7 @@
   <li><strong>To provide features you choose to use</strong> (Game Rooms, Premium, Google Drive backup, system requests, Twin Galaxies lookups): this is necessary to provide the service you asked for (performance of a contract).</li>
   <li><strong>Push notifications:</strong> your consent, which you give in Android’s notification prompt and can withdraw at any time in Android settings.</li>
   <li><strong>Discord posting for a room:</strong> the legitimate interest of the room’s owner and members in sharing scores with their community. You can object at any time by sharing only with chosen members, leaving the room, or contacting us.</li>
+  <li><strong>Telegram posting for a room:</strong> your consent, which the app asks for before anything of yours is posted to Telegram. You can withdraw it at any time in the room’s settings or by leaving the room.</li>
   <li><strong>Box art lookups, answering messages you send us, keeping the service secure and fixing problems:</strong> our legitimate interest in running a working, safe app. These uses involve very little data, and you can object at any time.</li>
 </ul>
 
@@ -112,7 +115,7 @@
 <ul>
   <li><strong>Your journal:</strong> delete individual games and scores in the app, or uninstall the app (or clear its storage) to remove everything on your device.</li>
   <li><strong>Google Drive backup:</strong> turn off backup in the app, and remove the app’s hidden data in Google Drive (Drive settings &gt; Manage apps &gt; Attract Mode &gt; Delete hidden app data).</li>
-  <li><strong>Game Rooms:</strong> in the app, go to Settings &gt; Delete Game Rooms account. This deletes every score you shared, your player name, your notification tokens, the Discord messages the app posted about you, and your sign-in. It removes you from rooms you joined. Rooms you still own are deleted for everyone, so the app first offers to hand them over to another member. Leaving a room deletes the scores you shared in it, and deleting a room you own deletes everything shared in it.</li>
+  <li><strong>Game Rooms:</strong> in the app, go to Settings &gt; Delete Game Rooms account. This deletes every score you shared, your player name, your notification tokens, the Discord and Telegram messages the app posted about you, and your sign-in. It removes you from rooms you joined. Rooms you still own are deleted for everyone, so the app first offers to hand them over to another member. Leaving a room deletes the scores you shared in it, and deleting a room you own deletes everything shared in it.</li>
   <li><strong>Can’t use the app?</strong> Contact us using the form below and say you want your Game Rooms account deleted. We’ll delete it and confirm, normally within 30 days.</li>
   <li><strong>Subscription records:</strong> you can cancel Premium in Google Play. Purchase records kept by Google and RevenueCat follow their own retention rules, and we can ask RevenueCat to delete your records if you contact us.</li>
 </ul>
@@ -120,7 +123,7 @@
 <ul>
   <li><strong>Your journal</strong> stays on your phone until you delete it. We never have a copy.</li>
   <li><strong>Game Rooms data</strong> is kept only while your account exists. When you delete it, it is removed from our database straight away.</li>
-  <li><strong>Discord message IDs</strong> are kept as long as the room and your account exist, so the posts can be deleted.</li>
+  <li><strong>Discord and Telegram message IDs</strong> are kept as long as the room and your account exist, so the posts can be deleted.</li>
   <li><strong>Messages and system requests you send us</strong> are kept in our email for up to 2 years so we can follow up, then deleted. Formspree keeps its copy under <a href="https://formspree.io/legal/privacy-policy">its own policy</a>.</li>
   <li><strong>Technical logs</strong> at Google are deleted automatically, normally within 30 days.</li>
   <li><strong>Purchase records</strong> are kept by Google and RevenueCat under their own rules, which include legal requirements to keep financial records.</li>
@@ -138,13 +141,13 @@
 <p>To use any of these rights, email us or use the <a href="#contact">form below</a>. We may ask you to confirm it’s your account, and we’ll reply within one month. If you are in the EEA, the UK or Switzerland, you can also complain to your local data protection authority, although we’d appreciate the chance to sort it out first.</p>
 
 <h2>Where your data is processed</h2>
-<p>We use service providers that store or process data in the United States: Google (Firebase and Google Drive), RevenueCat, Formspree and Discord. Twin Galaxies, ScreenScraper (France) and GitHub may also see your IP address when the app contacts them. When personal data from the EEA, the UK or Switzerland goes to the United States, we rely on the provider’s certification under the EU‑U.S. Data Privacy Framework (and its UK and Swiss extensions) where they have one, or on the European Commission’s Standard Contractual Clauses in their data processing terms. You can ask us for more detail.</p>
+<p>We use service providers that store or process data in the United States: Google (Firebase and Google Drive), RevenueCat, Formspree and Discord. Twin Galaxies, ScreenScraper (France) and GitHub may also see your IP address when the app contacts them. When personal data from the EEA, the UK or Switzerland goes to the United States, we rely on the provider’s certification under the EU‑U.S. Data Privacy Framework (and its UK and Swiss extensions) where they have one, or on the European Commission’s Standard Contractual Clauses in their data processing terms. Telegram processes data outside the EU, including in Dubai, and is not covered by those safeguards, which is why Telegram posting happens only with your explicit consent. You can ask us for more detail.</p>
 
 <h2>Security</h2>
 <p>Data the app sends is encrypted in transit (HTTPS). Game Rooms data is protected by Firebase security rules so that only the right room members can read it.</p>
 
 <h2>Children</h2>
-<p>Attract Mode is not directed at children under 13. Game Rooms, and the Discord features that go with it, are only for people aged 16 or older. We don’t knowingly collect personal information from children under 13, or Game Rooms data from anyone under 16. If you believe a child has created a Game Rooms account, contact us and we will delete it.</p>
+<p>Attract Mode is not directed at children under 13. Game Rooms, and the Discord and Telegram features that go with it, are only for people aged 16 or older. We don’t knowingly collect personal information from children under 13, or Game Rooms data from anyone under 16. If you believe a child has created a Game Rooms account, contact us and we will delete it.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, we’ll post the new version on this page and update the date at the top. If a change is significant, we’ll also mention it in the app.</p>
